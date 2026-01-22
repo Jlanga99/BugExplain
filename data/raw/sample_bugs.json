@@ -1,0 +1,62 @@
+[
+  {
+    "id": "bug001",
+    "title": "App crashes on login",
+    "body": "When tapping the login button on Android 14, the app immediately exits with no error message displayed."
+  },
+  {
+    "id": "bug002",
+    "title": "Slow loading dashboard",
+    "body": "Users report that the dashboard takes more than 10 seconds to load due to an unoptimized database query."
+  },
+  {
+    "id": "bug003",
+    "title": "Push notifications not received",
+    "body": "iOS users on version 17.1 report that push notifications do not arrive unless the app is opened manually first."
+  },
+  {
+    "id": "bug004",
+    "title": "UI overlap on small screens",
+    "body": "On devices with 5-inch screens, the submit button overlaps the form text, making it difficult to complete the form."
+  },
+  {
+    "id": "bug005",
+    "title": "App freezes during image upload",
+    "body": "Uploading high-resolution images causes the app to freeze for several seconds before responding."
+  },
+  {
+    "id": "bug006",
+    "title": "Incorrect password error shown",
+    "body": "Even when entering the correct password, users receive an 'incorrect password' error due to a backend hashing mismatch."
+  },
+  {
+    "id": "bug007",
+    "title": "Bluetooth disconnects frequently",
+    "body": "The app loses Bluetooth connection with external sensors every few minutes, especially on Android 13 devices."
+  },
+  {
+    "id": "bug008",
+    "title": "Dark mode colors not applied",
+    "body": "Certain screens still show light mode colors despite the user selecting dark mode in settings."
+  },
+  {
+    "id": "bug009",
+    "title": "Search returns incomplete results",
+    "body": "Users report that searching for products sometimes returns only partial results due to a backend indexing issue."
+  },
+  {
+    "id": "bug010",
+    "title": "Audio cuts out during playback",
+    "body": "Streaming audio stops playing randomly after 3–5 minutes on certain Samsung devices."
+  },
+  {
+    "id": "bug011",
+    "title": "Location permissions ignored",
+    "body": "Even after granting location permission, the app still requests permission again when opening the map view."
+  },
+  {
+    "id": "bug012",
+    "title": "Login works only on Wi-Fi",
+    "body": "Users can log in when on Wi-Fi, but login fails with a timeout when on mobile data."
+  }
+]
